@@ -1,3 +1,6 @@
+<div align="center">
+
+<img src="developer-banner.png" width="100%" />
 # Hi, I'm Anas Mhiri 👋
 
 ### Data Engineering Student
